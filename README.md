@@ -210,6 +210,8 @@ void processData(AsyncResult &aResult) {
 }
 ```
 
+A standalone copy of this firmware is available at [`esp32/relay_controller/relay_controller.ino`](esp32/relay_controller/relay_controller.ino), with wiring and flashing notes in [`esp32/relay_controller/README.md`](esp32/relay_controller/README.md).
+
 ## Adding More Relays
 
 Edit `src/main.ts` and add a new entry to the `RELAYS` array:
